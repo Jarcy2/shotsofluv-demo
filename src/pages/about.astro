@@ -1,0 +1,196 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/header.astro';
+import Footer from '../components/footer.astro';
+---
+
+<Layout title="About Silvia | Shots of Luv">
+  <Header />
+
+  <!-- =========================
+     ABOUT – SECTION 1
+========================== -->
+<section class="about-section">
+  <div class="about-container">
+
+    <!-- TEXTO -->
+    <div class="about-text">
+      <h1>Hello there</h1>
+      <h2>Meet Silvia</h2>
+      <h3>something special about Silvia</h3>
+
+      <p>
+        I want to preserve those tender, unforgettable moments between you and
+        your baby freezing them in time so you can carry them with you for the
+        rest of your life.
+      </p>
+
+      <p>
+        My name is Silvia, and I am the proud owner of Shots of Luv, specializing
+        in newborn & maternity portraits. I am a U.S. Marine Corps veteran and
+        married to a U.S. Army war veteran. I earned my Bachelor’s Degree in
+        Liberal Arts from Stony Brook University, but photography has always been
+        my greatest passion.
+      </p>
+
+      <p>
+        Over the past several years, I have poured my heart into mastering the
+        art of newborn and maternity photography creating meaningful portraits
+        that reflect the identity, love, and connection of every family I meet.
+      </p>
+
+      <p>
+        My goal is simple: to make you fall in love with your memories every time
+        you see them displayed in your portraits.
+      </p>
+
+      <p class="signature">– Love, Silvia</p>
+    </div>
+
+    <!-- IMAGEN -->
+    <div class="about-image">
+      <img src="/src/assets/avif/abou1.avif" alt="About Silvia" />
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =========================
+     ABOUT – SECTION 2
+========================== -->
+<section class="about-section">
+  <div class="about-container reverse">
+
+    <!-- IMAGEN -->
+    <div class="about-image">
+      <img src="/src/assets/avif/about2.avif" alt="My Favorite Things" />
+    </div>
+
+    <!-- TEXTO -->
+    <div class="about-text">
+      <h2>My favorite things</h2>
+      <h3>My Favorite Things (Besides Photography)</h3>
+
+      <p><strong>1. Food</strong><br />
+        I’m a total foodie! I love exploring new restaurants and cooking meals
+        for my family there’s just something magical about good food shared with
+        the people you love.
+      </p>
+
+      <p><strong>2. Traveling</strong><br />
+        Whether it’s a quick road trip through sunny Florida or wandering the
+        Tuscan countryside, I adore discovering new places.
+      </p>
+
+      <p><strong>3. Family Time</strong><br />
+        Nothing matters more to me than my four boys, my husband and our three
+        kids. They are my heart and my greatest inspiration.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+  <Footer />
+</Layout>
+
+<style>
+/* =========================
+   ABOUT SECTIONS (GLOBAL)
+========================= */
+.about-section {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 0;   /* ⬅️ CLAVE: aquí se controla el espacio */
+}
+
+/* Contenedor simétrico */
+.about-container {
+  width: 1200px;
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* Invertido */
+.about-container.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Columnas iguales */
+.about-text,
+.about-image {
+  width: 50%;
+}
+
+/* =========================
+   TEXTO
+========================= */
+.about-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-text h1 {
+  font-size: 1.8rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+
+.about-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.about-text h3 {
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+
+.about-text p {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+}
+
+.signature {
+  margin-top: 2rem;
+  font-style: italic;
+}
+
+/* =========================
+   IMAGEN
+========================= */
+.about-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .about-text,
+  .about-image {
+    width: 100%;
+  }
+}
+
+</style>

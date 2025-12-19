@@ -1,0 +1,119 @@
+---
+// src/components/header.astro
+---
+
+<header class="site-header">
+  <nav class="nav left">
+    <a href="/">HOME</a>
+    <a href="/portfolio">PORTFOLIO</a>
+    <a href="/about">ABOUT SILVIA</a>
+  </nav>
+
+  <div class="logo">
+    <a href="/">
+      <img
+        src="/src/assets/Transparent-File_Logo-Pink(pp_w1200_h360).avif"
+        alt="Shots of Luv"
+      />
+    </a>
+  </div>
+
+  <nav class="nav right">
+    <a href="/press">PRESS + PRAISE</a>
+    <a >BLOG</a>
+    <a >CONTACT US</a>
+  </nav>
+</header>
+
+<style>
+.site-header {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  justify-content: center;
+  column-gap: 2.25rem;
+  padding: 2.5rem 0;
+  background: var(--color-background);
+  color: var(--color-primary);
+}
+
+.nav {
+  display: flex;
+  gap: 1.25rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  font-family: var(--font-secondary);
+}
+
+.nav.left {
+  justify-content: flex-end;
+}
+
+.nav.right {
+  justify-content: flex-start;
+}
+
+.nav a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s ease;
+}
+
+.nav a:hover {
+  opacity: 0.7;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo a {
+  display: block;
+}
+
+.logo img {
+  width: 100%;
+  max-width: 600px;
+  min-width: 260px;
+  height: auto;
+  display: block;
+}
+
+.nav.left {
+  margin-right: -0.4rem;
+}
+
+.nav.right {
+  margin-left: -0.4rem;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    grid-template-columns: 1fr;
+    row-gap: 1.75rem;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  .nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .nav.left,
+  .nav.right {
+    margin: 0;
+  }
+
+  .logo img {
+    width: 70%;
+    min-width: 220px;
+    margin: 0 auto;
+  }
+}
+</style>

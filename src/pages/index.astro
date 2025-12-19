@@ -1,0 +1,369 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/header.astro";
+import Footer from "../components/footer.astro";
+---
+
+<Layout>
+  <Header />
+
+  <!-- =========================
+       1. PHOTO CAROUSEL
+       770 x 770
+  ========================== -->
+  <section class="carousel-section">
+    <div class="carousel">
+      <div class="slide active">
+        <img src="/src/assets/avif/carrusel.avif" alt="Slide 1" />
+      </div>
+      <div class="slide">
+        <img src="/src/assets/avif/carrusel2.avif" alt="Slide 2" />
+      </div>
+      <div class="slide">
+        <img src="/src/assets/avif/carrusel3.avif" alt="Slide 3" />
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       2. KIND WORDS
+       770 x 1200
+       Text Left / Photo Right
+  ========================== -->
+  <section class="welcome-section welcome-about">
+
+    <div class="welcome-container">
+      <!-- TEXTO -->
+      <div class="welcome-text">
+        <h1>kind words</h1>
+
+        <p>
+          Silvia is so amazing! She's the BEST maternity and motherhood
+          photographer! Her passion and love for what she does shines through
+          every picture she takes. She has so much patience especially with the
+          little ones, is flexible, and she captures the perfect moment every
+          time!
+        </p>
+
+        <p class="author">- ROSSANA</p>
+      </div>
+
+      <!-- IMAGEN -->
+      <div class="welcome-image">
+        <img
+          src="/src/assets/avif/kindwords.avif"
+          alt="Newborn photography by Shots of Luv"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       3. WELCOME
+       770 x 1300
+       Photo Left / Text Right
+  ========================== -->
+  <section class="welcome-section2 welcome-about">
+    <div class="welcome-container">
+      <!-- IMAGEN -->
+      <div class="welcome-image">
+        <img src="/src/assets/avif/about.avif" alt="Welcome Photo" />
+      </div>
+
+      <!-- TEXTO -->
+      <div class="welcome-text">
+        <h1>Hello !</h1>
+
+        <p>
+          Welcome to Shots of Luv. I’m Silvia, a maternity and newborn
+          photographer dedicated to capturing the real, tender moments that tell
+          your family’s story.
+        </p>
+
+        <p>
+          I would be honored to help you preserve these beautiful memories for a
+          lifetime.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       4. CONTACT FORM
+       600 x 1000
+  ========================== -->
+  <section class="contact-section">
+    <form class="contact-form">
+      <h3>CONTACT US</h3>
+
+      <input type="text" placeholder="Name" />
+      <input type="tel" placeholder="Phone Number" />
+      <input type="email" placeholder="Email Address" />
+
+      <select>
+        <option>What Type of Session Would You Like to Book?</option>
+      </select>
+
+      <input
+        type="text"
+        placeholder="When is baby due? or When was baby born?"
+      />
+      <input
+        type="text"
+        placeholder="For MATERNITY: how many weeks? (Optional)"
+      />
+      <input
+        type="text"
+        placeholder="For MILESTONE / FIRST BIRTHDAYS: months? (Optional)"
+      />
+
+      <select>
+        <option>Where did you find Shots of Luv?</option>
+      </select>
+
+      <input type="text" placeholder="If referred, who? (Optional)" />
+
+      <div class="radio-group">
+        <label>
+          <input type="radio" name="language" /> English
+        </label>
+        <label>
+          <input type="radio" name="language" /> Spanish
+        </label>
+      </div>
+
+      <button type="submit">SEND</button>
+    </form>
+  </section>
+
+  <!-- =========================
+       5. THREE IMAGES GRID
+       700 x 400
+  ========================== -->
+  <section class="three-images">
+    <div class="image-card">
+      <img src="/src/assets/avif/footph1.avif" alt="Grid 1" />
+      <p>Newborn</p>
+    </div>
+
+    <div class="image-card">
+      <img src="/src/assets/avif/footph2.avif" alt="Grid 2" />
+      <p>Maternity</p>
+    </div>
+
+    <div class="image-card">
+      <img src="/src/assets/avif/footph3.avif" alt="Grid 3" />
+      <p>Family</p>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<style>
+  @font-face {
+    font-family: "Worcester Becker";
+    src: url("/src/assets/fonts/worcester-round-becker-italic.ttf")
+      format("truetype");
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  /* =========================
+   CAROUSEL
+========================= */
+  .carousel-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0.1rem;
+  }
+
+  .carousel {
+    width: 772px;
+    height: 772px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    animation: fade 12s infinite;
+  }
+
+  .slide:nth-child(1) {
+    animation-delay: 0s;
+  }
+  .slide:nth-child(2) {
+    animation-delay: 4s;
+  }
+  .slide:nth-child(3) {
+    animation-delay: 8s;
+  }
+
+  .slide img {
+    max-width: 700%;
+    max-height: 700%;
+    transform: scale(1.1);
+  }
+
+  @keyframes fade {
+    0% {
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    30% {
+      opacity: 1;
+    }
+    40% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+
+  /* =========================
+   WELCOME / KIND WORDS (DUPLICADO)
+========================= */
+  .welcome-section {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+    background-color: rgb(250, 246, 246);
+  }
+  .welcome-section2 {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+  }
+
+  /* ⬆️ DUPLICAMOS EL BLOQUE */
+  .welcome-container {
+    width: 1200px;
+    display: flex;
+    padding: 4rem 0; /* controla altura real */
+  }
+
+  /* Reverse (Hello) */
+  .welcome-container.reverse {
+    flex-direction: row-reverse;
+  }
+
+  /* Columnas */
+  .welcome-text,
+  .welcome-image {
+    width: 50%;
+  }
+
+  /* Texto escalado */
+  .welcome-text {
+    padding: 6rem; /* antes 4rem */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .welcome-text h1 {
+    font-size: 3rem; /* antes 2rem */
+    margin-bottom: 1rem;
+  }
+
+  .welcome-text p {
+    font-size: 1.2rem;
+    line-height: 2;
+    margin-bottom: 2rem;
+  }
+
+  .author {
+    margin-top: 3rem;
+    font-style: italic;
+    font-size: 1.1rem;
+  }
+
+  /* Imagen enorme */
+  .welcome-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .welcome-image img {
+    width: 100%;
+    max-width: 1700px; /* antes 850 */
+    height: auto;
+    object-fit: cover;
+  }
+  .welcome-about .welcome-text h1 {
+    font-family: "Worcester Becker", serif;
+    font-size: 3.2rem;
+    letter-spacing: 0.05em;
+  }
+
+  .welcome-about .welcome-text p {
+    font-family: "Worcester Becker", serif;
+    font-size: 1.3rem;
+    line-height: 1.9;
+  }
+
+  /* =========================
+   CONTACT FORM
+========================= */
+  .contact-section {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+  }
+
+  .contact-form {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  button {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    cursor: pointer;
+  }
+
+  .contact-form input,
+  .contact-form select {
+    padding: 0.75rem;
+  }
+
+  .radio-group {
+    display: flex;
+    gap: 2rem;
+  }
+
+  /* =========================
+   THREE IMAGES
+========================= */
+  .three-images {
+    width: 900px;
+    height: 400px;
+    margin: 2rem auto;
+    display: flex;
+    gap: 1rem;
+  }
+
+  .image-card {
+    flex: 1;
+    text-align: center;
+  }
+
+  .image-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+  }
+</style>

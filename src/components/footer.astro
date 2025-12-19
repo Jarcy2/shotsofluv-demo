@@ -1,0 +1,157 @@
+---
+/*
+  Footer Shots of Luv – réplica editorial corregida
+  - Jerarquía tipográfica invertida
+  - Espaciado controlado
+  - Estilo limpio y fiel
+*/
+---
+
+<footer class="site-footer">
+  <!-- Zona superior -->
+  <div class="footer-top">
+    <!-- Left -->
+    <div class="footer-col left">
+      <h4>BOOKING</h4>
+      <p class="italic">contact us</p>
+      <p>(305)561-2572</p>
+      <p class="italic">E-mail</p>
+    </div>
+
+    <!-- Center -->
+    <div class="footer-col center">
+      <h4>SHOTS OF LUV</h4>
+      <p>we provide you with fine art beautiful, lovely curated images</p>
+      <p>to last you a lifetime</p>
+
+      <div class="socials">
+        <span aria-label="facebook">f</span>
+        <span aria-label="instagram">◎</span>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="footer-col right">
+      <h4>BLOG</h4>
+      <p class="italic">the latest</p>
+    </div>
+  </div>
+
+  <!-- Zona inferior -->
+  <div class="footer-bottom">
+    © 2025 Shots of Luv | South Florida Newborn & Maternity Photographer |
+    ProPhoto Custom Blog | Made by Swoone
+  </div>
+</footer>
+
+<style>
+/* =========================
+   Base
+========================= */
+.site-footer {
+  background: #faf7f5;
+  color: #000;
+}
+
+/* =========================
+   Top layout
+========================= */
+.footer-top {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-content: center;
+  gap: 16rem;
+  padding: 2.5rem 2rem 2rem;
+  align-items: start;
+}
+
+/* =========================
+   Columns
+========================= */
+.footer-col {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.footer-col.left {
+  text-align: left;
+}
+
+.footer-col.center {
+  text-align: center;
+  max-width: 520px;
+}
+
+.footer-col.right {
+  text-align: right;
+}
+
+/* =========================
+   Headings (más negros)
+========================= */
+.footer-col h4 {
+  font-size: 0.75rem;
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.32em;
+  font-weight: 700;
+}
+
+/* =========================
+   Paragraphs (más ligeros)
+========================= */
+.footer-col p {
+  margin: 0.25rem 0;
+  line-height: 1.5;
+  text-transform: none;
+  letter-spacing: 0.06em;
+  font-weight: 300;
+}
+
+/* Italic text */
+.footer-col .italic {
+  font-style: italic;
+  font-weight: 300;
+}
+
+/* =========================
+   Social icons
+========================= */
+.socials {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  font-size: 1rem;
+  opacity: 0.4;
+}
+
+/* =========================
+   Bottom bar (italic)
+========================= */
+.footer-bottom {
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  padding: 1rem 1rem;
+  text-align: center;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 900px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+
+  .footer-col.left,
+  .footer-col.right {
+    text-align: center;
+  }
+}
+</style>

@@ -1,0 +1,141 @@
+---
+// src/components/Hero.astro
+const { imageUrl, title, subtitle, ctaText, ctaLink } = Astro.props;
+---
+
+<section class="hero">
+  <div class="hero-image">
+    <img 
+      src={imageUrl || "/images/hero-default.jpg"} 
+      alt={title || "Shots of Luv Photography"} 
+    />
+    <div class="hero-overlay"></div>
+  </div>
+  
+  <div class="hero-content">
+    <div class="hero-text">
+      {title && <h1 class="hero-title">{title}</h1>}
+      {subtitle && <p class="hero-subtitle">{subtitle}</p>}
+      {ctaText && ctaLink && (
+        <a href={ctaLink} class="btn btn-primary hero-cta">
+          {ctaText}
+        </a>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+.hero {
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  min-height: 600px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: var(--color-white);
+  padding: 0 2rem;
+  max-width: 800px;
+  animation: fadeIn 1s ease-out;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05em;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+  line-height: 1.2;
+  font-family: var(--font-primary);
+  color: var(--color-white);
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  margin-bottom: 2.5rem;
+  font-style: italic;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-cta {
+  font-size: 0.85rem;
+  padding: 1.25rem 3rem;
+  border-color: var(--color-white);
+  color: var(--color-white);
+  background: transparent;
+}
+
+.hero-cta:hover {
+  background: var(--color-white);
+  color: var(--color-primary);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: 70vh;
+    min-height: 500px;
+  }
+  
+  .hero-title {
+    font-size: 2.75rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    height: 60vh;
+    min-height: 450px;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .hero-cta {
+    padding: 1rem 2.5rem;
+  }
+}
+</style>

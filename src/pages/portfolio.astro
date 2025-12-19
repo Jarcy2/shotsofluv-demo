@@ -1,0 +1,112 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/header.astro';
+import Footer from '../components/footer.astro';
+---
+
+<Layout title="Portfolio | Shots of Luv">
+  <Header />
+
+  <main>
+    <!-- HEADER -->
+    <section class="page-header">
+      <div class="container-narrow text-center">
+        <h1>Portfolio</h1>
+        <div class="divider"></div>
+        <p class="page-subtitle">
+          A collection of our finest work
+        </p>
+      </div>
+    </section>
+
+    <!-- MOSAIC -->
+    <section class="portfolio-section">
+      <div class="portfolio-masonry">
+        <img src="/src/assets/avif/portfolio1.avif" alt="" />
+        <img src="/src/assets/avif/portfolio2.avif" alt="" />
+        <img src="/src/assets/avif/portfolio3.avif" alt="" />
+        <img src="/src/assets/avif/portfolio4.avif" alt="" />
+        <img src="/src/assets/avif/portfolio5.avif" alt="" />
+        <img src="/src/assets/avif/portfolio6.avif" alt="" />
+        <img src="/src/assets/avif/portfolio7.avif" alt="" />
+        <img src="/src/assets/avif/portfolio8.avif" alt="" />
+        <img src="/src/assets/avif/portfolio9.avif" alt="" />
+        <img src="/src/assets/avif/portfolio10.avif" alt="" />
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<style>
+/* =========================
+   PORTFOLIO MOSAIC (EDITORIAL)
+========================= */
+
+.portfolio-section {
+  padding: 3rem 0 5rem;
+  background: #fff;
+}
+
+.portfolio-masonry {
+  max-width: 1500px;
+  margin: 0 auto;
+  
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0; /* ⬅️ SIN espacios */
+}
+
+.portfolio-masonry img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  
+  margin: 0;
+  padding: 0;
+  
+  object-fit: cover;
+}
+
+/* Patrón de alturas para crear el mosaico */
+.portfolio-masonry img:nth-child(1) { grid-row: span 2; }
+.portfolio-masonry img:nth-child(2) { grid-row: span 1; }
+.portfolio-masonry img:nth-child(3) { grid-row: span 2; }
+.portfolio-masonry img:nth-child(4) { grid-row: span 1; }
+.portfolio-masonry img:nth-child(5) { grid-row: span 2; }
+.portfolio-masonry img:nth-child(6) { grid-row: span 2; }
+.portfolio-masonry img:nth-child(7) { grid-row: span 1; }
+.portfolio-masonry img:nth-child(8) { grid-row: span 2; }
+.portfolio-masonry img:nth-child(9) { grid-row: span 1; }
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 1100px) {
+  .portfolio-masonry {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Ajustar patrón para 2 columnas */
+  .portfolio-masonry img:nth-child(odd) { grid-row: span 2; }
+  .portfolio-masonry img:nth-child(even) { grid-row: span 1; }
+}
+
+@media (max-width: 600px) {
+  .portfolio-section {
+    padding: 2rem 0 3rem;
+  }
+  
+  .portfolio-masonry {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Una columna: todas las imágenes mismo tamaño */
+  .portfolio-masonry img {
+    grid-row: span 1;
+    aspect-ratio: 3/4;
+  }
+}
+</style>

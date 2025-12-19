@@ -1,0 +1,93 @@
+---
+// src/pages/contact.astro
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/header.astro';
+import Footer from '../components/footer.astro';
+---
+
+<Layout title="Contact | Shots of Luv">
+  <Header />
+  
+  <main>
+    <section class="page-header">
+      <div class="container-narrow text-center">
+        <h1>Contact Us</h1>
+        <div class="divider"></div>
+        <p class="page-subtitle">
+          Let's create beautiful memories together
+        </p>
+      </div>
+    </section>
+    
+    <section class="content-section section">
+      <div class="container-narrow text-center">
+        <p>Contact form coming soon...</p>
+        <div class="contact-info mt-lg">
+          <p><strong>Phone:</strong> (305) 561-2572</p>
+          <p><strong>Email:</strong> hello@shotsofluv.com</p>
+        </div>
+        <a href="/" class="btn mt-lg">Back to Home</a>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</Layout>
+
+<style>
+.page-header {
+  padding: 6rem 0 4rem;
+  background: var(--color-white);
+}
+
+.page-header h1 {
+  font-size: 3.5rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  background: var(--color-primary);
+  margin: 0 auto 2rem;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+  font-style: italic;
+}
+
+.content-section {
+  background: var(--color-background);
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+}
+
+.contact-info {
+  margin: 2rem 0;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+@media (max-width: 900px) {
+  .page-header h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-header {
+    padding: 4rem 0 3rem;
+  }
+  
+  .page-header h1 {
+    font-size: 2rem;
+  }
+}
+</style>

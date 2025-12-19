@@ -1,0 +1,221 @@
+---
+// src/pages/kind-words.astro
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/header.astro';
+import Footer from '../components/footer.astro';
+---
+
+<Layout title="Kind Words | Shots of Luv">
+  <Header />
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+      <div class="container-narrow">
+        <h1>kind words</h1>
+        <div class="divider"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+      <div class="container-narrow">
+
+        <div class="testimonial">
+          <h3>Michele L.</h3>
+          <p class="session">newborn session</p>
+          <p>
+            Silvia and Gaby are so patient and loving! Silvia did such an amazing job!
+            It was so hard to pick my favorites because I truly loved every shot she took!
+            I recommend her to anyone who wants to capture they’re little one!
+          </p>
+        </div>
+
+        <div class="testimonial">
+          <h3>Katia R.</h3>
+          <p class="session">newborn + first birthday session</p>
+          <p>
+            After a lot of research we decided to work with Silvia for our newborn pictures.
+            We were so impressed with the session and the results of her work, that also booked
+            her for a Cake Smash first birthday photoshoot.
+          </p>
+          <p>
+            Silvia is awesome! she is incredibly patient and goes above and beyond to make sure
+            everything is perfect and that her clients are happy. The backdrops and props she
+            prepares for the photoshoots are very beautiful and unique.
+          </p>
+          <p>
+            Everything was very custom for both photoshoots, she took our ideas and created
+            something special and unforgettable. We are very happy with the results of both
+            sessions and would highly recommend Shots of Luv.
+          </p>
+        </div>
+
+        <div class="testimonial">
+          <h3>Rachelle G.</h3>
+          <p class="session">newborn + milestone session</p>
+          <p>
+            I have done newborn and milestone pictures with shots of luv and after every photo
+            shoot, I’m blown away. Silvia has an amazing eye, she is incredibly talented.
+            My kids are a handful and she brings out their best, with love and patience.
+          </p>
+        </div>
+
+        <div class="testimonial">
+          <h3>Lauren C.</h3>
+          <p class="session">motherhood + milestone session</p>
+          <p>
+            I booked a mommy and me session with Silvia and had such a great experience.
+            She was professional, friendly and kind. I loved her studio it was clean and spacious.
+          </p>
+          <p>
+            She had beautiful dress options for me to choose from. I will book Shots of Luv
+            for all of my family photo needs. I enjoyed the photoshoot it was fun and the
+            pictures came out amazing.
+          </p>
+        </div>
+
+        <div class="testimonial">
+          <h3>Jenna S.</h3>
+          <p class="session">maternity + newborn session</p>
+          <p>
+            Silvia provided myself and family a wonderful experience! I was referred to her
+            for my maternity photos and from start to finish she gathered all the details
+            I was looking for and made me feel comfortable throughout our entire session.
+          </p>
+          <p>
+            She also provided details to contact professionals for hair and make up to make
+            my entire day special! We also used Silvia for our newborn photos as the maternity
+            ones were so amazing of course we went to her!
+          </p>
+          <p>
+            She did such an amazing job with our son and family photos! I highly recommend
+            her for all photo needs for individual and family memories!
+          </p>
+        </div>
+
+        <div class="testimonial">
+          <h3>Andrea + Chris</h3>
+          <p class="session">maternity + newborn session</p>
+          <p>
+            Silvia is one of the biggest pro's in the game... I am a repeat customer.
+          </p>
+        </div>
+
+        <div class="testimonial">
+          <h3>Katherine H.</h3>
+          <p class="session">newborn session</p>
+          <p>
+            Silvia is so talented and her work speaks for itself! She did my daughter’s
+            newborn pictures a few weeks after the most recommended time frame and she
+            managed to capture the newborn pictures that we had imagined, despite our
+            daughter being more alert due to her age.
+          </p>
+          <p>
+            We found her last minute and Silvia was quick to respond and took her time for
+            a pre consultation and to explain the pictures that she would be able to get of her.
+          </p>
+          <p>
+            During the shoot she went above and beyond to make sure to get all the different
+            shots she knew she could get with our daughter, no matter how long it could take
+            to get her to settle for the shot.
+          </p>
+          <p>
+            Silvia made us feel super comfortable throughout the whole process, which was
+            specially relieving as first time parents.
+          </p>
+          <p>
+            The best part was seeing the final product. The pictures are so beautiful!!
+            The video made me cry as I thought about her very early days.
+          </p>
+          <p>
+            I just took Mother’s Day pictures with Silvia and I’m excited to keep capturing
+            memories and milestones of our daughter with her.
+          </p>
+        </div>
+
+        <div class="testimonial">
+          <h3>STEF + JP</h3>
+          <p class="session">maternity + newborn session</p>
+          <p>
+            Working with Silvia has been a pleasure from beginning to end. Because of her
+            passion for photography and capturing the precious moments we are living as a family
+            we trusted her with our maternity and newborn photography sessions.
+          </p>
+          <p>
+            Not only the experience was incomparable but the end product was flawless.
+            We loved her work and will definitely use her again in the future and recommend
+            her services to anyone looking for an experienced and well priced photographer.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<style>
+/* HEADER */
+.page-header {
+  padding: 5rem 0 2rem;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  text-align: center;
+  text-transform: lowercase;
+}
+
+.divider {
+  width: 50px;
+  height: 2px;
+  background: var(--color-primary);
+  margin: 1.5rem auto 0;
+}
+
+/* TESTIMONIALS */
+.testimonials-section {
+  padding: 2rem 0 5rem;
+}
+
+.container-narrow {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.testimonial {
+  margin-bottom: 4rem;
+}
+
+.testimonial h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.3rem;
+}
+
+.session {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-bottom: 1.3rem;
+}
+
+.testimonial p {
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .page-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .testimonial {
+    margin-bottom: 3rem;
+  }
+}
+</style>
